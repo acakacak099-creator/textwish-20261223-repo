@@ -1,0 +1,3 @@
+Build a fresh entry for the make.fun bounty "One Sentence: The Text
+Message You Wish You Had Sent": a small program that writes one
+specific, human sentence — the unsent text — to /output/entry.txt.
